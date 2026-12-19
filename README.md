@@ -33,3 +33,7 @@ Assumes usage of the [docker proxy server](https://github.com/linuxserver/docker
 
 TODO:
 Support docker socket bind?
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
